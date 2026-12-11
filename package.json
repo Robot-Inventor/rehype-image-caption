@@ -28,12 +28,12 @@
   "scripts": {
     "test": "vitest",
     "build": "tsc",
-    "version": "npm run build && git add .",
+    "version": "bun run build && git add .",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "lint": "oxlint src",
-    "ci:version": "changeset version && npm run version",
-    "ci:publish": "npm run build && changeset publish"
+    "ci:version": "changeset version && bun run version",
+    "ci:publish": "bun run build && changeset publish"
   },
   "dependencies": {
     "hast-util-is-element": "^3.0.0",
