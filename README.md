@@ -63,31 +63,31 @@ Wrap images without captions in a `<figure>` tag. If set to `false`, images with
 ### Build
 
 ```sh
-npm run build
+bun run build
 ```
 
 ### Format
 
 ```sh
-npm run format
+bun run format
 ```
 
 or
 
 ```sh
-npm run format:check
+bun run format:check
 ```
 
 ### Lint
 
 ```sh
-npm run lint
+bun run lint
 ```
 
 ### Test
 
 ```sh
-npm run test
+bun run test
 ```
 
 ### Pull Requests
@@ -95,5 +95,5 @@ npm run test
 This repository uses [Changesets](https://github.com/changesets/changesets) to manage versioning and releases. When creating a pull request, please run the Changesets CLI and commit the changeset file.
 
 ```bash
-npx changeset
+bunx changeset
 ```
