@@ -1,5 +1,11 @@
 # rehype-image-caption
 
+## 2.1.17
+
+### Patch Changes
+
+- [#461](https://github.com/Robot-Inventor/rehype-image-caption/pull/461) [`9bdd56a`](https://github.com/Robot-Inventor/rehype-image-caption/commit/9bdd56ad4ec3e56b4a913e4d7967fdc8863458e8) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - chore: add `@types/hast` to the dependencies and setup Knip
+
 ## 2.1.16
 
 ### Patch Changes
