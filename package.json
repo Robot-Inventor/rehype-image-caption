@@ -27,11 +27,11 @@
   },
   "scripts": {
     "test": "vitest",
-    "build": "tsc",
+    "build": "tsrs",
     "version": "bun run build && git add .",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "lint": "oxlint src",
+    "lint": "oxlint --type-check src",
     "ci:version": "changeset version && bun run version",
     "ci:publish": "bun run build && changeset publish"
   },
@@ -53,7 +53,7 @@
     "remark-breaks": "^4.0.0",
     "remark-parse": "^11.0.0",
     "remark-rehype": "^11.1.2",
-    "typescript": "^7.0.2",
+    "tsrs": "^7.1.0-rc.5",
     "vitest": "^5.1.2"
   }
 }
