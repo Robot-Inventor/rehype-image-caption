@@ -31,14 +31,14 @@
     "version": "bun run build && git add .",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "lint": "oxlint --type-check src",
+    "lint": "knip && oxlint --type-check src",
     "ci:version": "changeset version && bun run version",
     "ci:publish": "bun run build && changeset publish"
   },
   "dependencies": {
+    "@types/hast": "^3.0.5",
     "hast-util-is-element": "^3.0.0",
     "mdast-util-mdx-jsx": "^3.2.2",
-    "rehype": "^13.0.2",
     "unified": "^11.0.5",
     "unist-util-visit": "^5.2.0"
   },
@@ -47,6 +47,7 @@
     "@changesets/cli": "^3.2.0",
     "@robot-inventor/oxlint-config": "^2.2.2",
     "@robot-inventor/tsconfig-base": "^7.2.0",
+    "knip": "^6.56.2",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
     "rehype-stringify": "^10.0.1",
