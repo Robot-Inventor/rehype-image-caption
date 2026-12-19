@@ -54,7 +54,7 @@
     "remark-breaks": "^4.0.0",
     "remark-parse": "^11.0.0",
     "remark-rehype": "^11.1.2",
-    "tsrs": "^7.1.0-rc.5",
+    "tsrs": "^7.1.0",
     "vitest": "^5.1.2"
   }
 }
