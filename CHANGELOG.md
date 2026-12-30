@@ -1,5 +1,11 @@
 # rehype-image-caption
 
+## 2.1.18
+
+### Patch Changes
+
+- [#467](https://github.com/Robot-Inventor/rehype-image-caption/pull/467) [`932e124`](https://github.com/Robot-Inventor/rehype-image-caption/commit/932e124ccf3ba2ed6af82de684edaf3631db375a) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency unified to ^11.0.6
+
 ## 2.1.17
 
 ### Patch Changes
